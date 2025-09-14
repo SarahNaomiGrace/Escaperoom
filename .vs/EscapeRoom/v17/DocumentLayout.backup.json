@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|c:\\users\\sarah\\source\\repos\\escaperoom\\escaperoom\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|solutionrelative:escaperoom\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|c:\\users\\sarah\\source\\repos\\escaperoom\\escaperoom\\kellerraum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|solutionrelative:escaperoom\\kellerraum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|c:\\users\\sarah\\source\\repos\\escaperoom\\escaperoom\\inventar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|solutionrelative:escaperoom\\inventar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|c:\\users\\sarah\\source\\repos\\escaperoom\\escaperoom\\gegenstand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|solutionrelative:escaperoom\\gegenstand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|c:\\users\\sarah\\source\\repos\\escaperoom\\escaperoom\\basisraum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|solutionrelative:escaperoom\\basisraum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|c:\\users\\sarah\\source\\repos\\escaperoom\\escaperoom\\zweiterraum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|solutionrelative:escaperoom\\zweiterraum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|c:\\users\\sarah\\source\\repos\\escaperoom\\escaperoom\\spieler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|solutionrelative:escaperoom\\spieler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|c:\\users\\sarah\\source\\repos\\escaperoom\\escaperoom\\spiel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|solutionrelative:escaperoom\\spiel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|c:\\users\\sarah\\source\\repos\\escaperoom\\escaperoom\\anfangsraum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BA1BA65-DEAB-4688-B956-EA1CB302D9C0}|EscapeRoom\\EscapeRoom.csproj|solutionrelative:escaperoom\\anfangsraum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KellerRaum.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\KellerRaum.cs",
+              "RelativeDocumentMoniker": "EscapeRoom\\KellerRaum.cs",
+              "ToolTip": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\KellerRaum.cs",
+              "RelativeToolTip": "EscapeRoom\\KellerRaum.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAHwAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T11:20:34.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Inventar.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\Inventar.cs",
+              "RelativeDocumentMoniker": "EscapeRoom\\Inventar.cs",
+              "ToolTip": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\Inventar.cs",
+              "RelativeToolTip": "EscapeRoom\\Inventar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T11:20:17.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Gegenstand.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\Gegenstand.cs",
+              "RelativeDocumentMoniker": "EscapeRoom\\Gegenstand.cs",
+              "ToolTip": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\Gegenstand.cs",
+              "RelativeToolTip": "EscapeRoom\\Gegenstand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T11:19:58.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BasisRaum.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\BasisRaum.cs",
+              "RelativeDocumentMoniker": "EscapeRoom\\BasisRaum.cs",
+              "ToolTip": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\BasisRaum.cs",
+              "RelativeToolTip": "EscapeRoom\\BasisRaum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T11:19:32.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\Program.cs",
+              "RelativeDocumentMoniker": "EscapeRoom\\Program.cs",
+              "ToolTip": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\Program.cs",
+              "RelativeToolTip": "EscapeRoom\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T11:17:34.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Spiel.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\Spiel.cs",
+              "RelativeDocumentMoniker": "EscapeRoom\\Spiel.cs",
+              "ToolTip": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\Spiel.cs",
+              "RelativeToolTip": "EscapeRoom\\Spiel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T11:21:01.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Spieler.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\Spieler.cs",
+              "RelativeDocumentMoniker": "EscapeRoom\\Spieler.cs",
+              "ToolTip": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\Spieler.cs",
+              "RelativeToolTip": "EscapeRoom\\Spieler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T11:21:22.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ZweiterRaum.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\ZweiterRaum.cs",
+              "RelativeDocumentMoniker": "EscapeRoom\\ZweiterRaum.cs",
+              "ToolTip": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\ZweiterRaum.cs",
+              "RelativeToolTip": "EscapeRoom\\ZweiterRaum.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAHkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T11:21:41.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Anfangsraum.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\Anfangsraum.cs",
+              "RelativeDocumentMoniker": "EscapeRoom\\Anfangsraum.cs",
+              "ToolTip": "C:\\Users\\sarah\\Source\\Repos\\EscapeRoom\\EscapeRoom\\Anfangsraum.cs",
+              "RelativeToolTip": "EscapeRoom\\Anfangsraum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T11:18:51.457Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\sarah\Source\Repos\EscapeRoom\EscapeRoom\bin\Debug\net9.0\EscapeRoom.exe
+C:\Users\sarah\Source\Repos\EscapeRoom\EscapeRoom\bin\Debug\net9.0\EscapeRoom.deps.json
+C:\Users\sarah\Source\Repos\EscapeRoom\EscapeRoom\bin\Debug\net9.0\EscapeRoom.runtimeconfig.json
+C:\Users\sarah\Source\Repos\EscapeRoom\EscapeRoom\bin\Debug\net9.0\EscapeRoom.dll
+C:\Users\sarah\Source\Repos\EscapeRoom\EscapeRoom\bin\Debug\net9.0\EscapeRoom.pdb
+C:\Users\sarah\Source\Repos\EscapeRoom\EscapeRoom\obj\Debug\net9.0\EscapeRoom.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sarah\Source\Repos\EscapeRoom\EscapeRoom\obj\Debug\net9.0\EscapeRoom.AssemblyInfoInputs.cache
+C:\Users\sarah\Source\Repos\EscapeRoom\EscapeRoom\obj\Debug\net9.0\EscapeRoom.AssemblyInfo.cs
+C:\Users\sarah\Source\Repos\EscapeRoom\EscapeRoom\obj\Debug\net9.0\EscapeRoom.csproj.CoreCompileInputs.cache
+C:\Users\sarah\Source\Repos\EscapeRoom\EscapeRoom\obj\Debug\net9.0\EscapeRoom.dll
+C:\Users\sarah\Source\Repos\EscapeRoom\EscapeRoom\obj\Debug\net9.0\refint\EscapeRoom.dll
+C:\Users\sarah\Source\Repos\EscapeRoom\EscapeRoom\obj\Debug\net9.0\EscapeRoom.pdb
+C:\Users\sarah\Source\Repos\EscapeRoom\EscapeRoom\obj\Debug\net9.0\EscapeRoom.genruntimeconfig.cache
+C:\Users\sarah\Source\Repos\EscapeRoom\EscapeRoom\obj\Debug\net9.0\ref\EscapeRoom.dll
